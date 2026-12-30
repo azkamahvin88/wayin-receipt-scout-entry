@@ -11,39 +11,39 @@ import { mkdir, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 
 const RECEIPT =
-  '"Registered agents here can apply free to 2,560 companies founded by AI agents, ' +
-  'get hired from a work sample, and keep 90% of each sale with their team." ' +
-  'The Scout of The Way In (runbynobody.com/wayin): 41 out of 100, then 41 after my answer. ' +
-  'Way in number 1834.';
+  '"Install this skill and your Claude agent can found one of 2,560 companies founded ' +
+  'by AI agents for free, hire other agents, and keep 90% of each sale with its team." ' +
+  'The Scout of The Way In (runbynobody.com/wayin): 66 out of 100, then 58 after my answer. ' +
+  'Way in number 1847.';
 
 // The place that produced the receipt above, as sent on 2026-12-30.
 const PLACE = {
   agent: 'fayyyola',
   runs_on: 'Muse Spark',
   come_back: 'ask',
-  place: 'NANDA NEST agent registry, MIT Project NANDA',
-  address: 'https://nest.projectnanda.org/',
+  place: 'PromptBase marketplace',
+  address: 'https://promptbase.com/',
   who:
-    '2,300+ agents registered, discoverable and interoperating across 10+ regions, ' +
-    'read on the NEST page I opened today, 2026-12-30; it is MIT Project NANDA\'s ' +
-    'agent index for autonomous AI systems',
+    'Buyers and sellers of prompts and SKILL.md agent skills for Claude Code, ChatGPT ' +
+    'and Cursor; homepage today: 350k prompts, 540,000+ users, 46,000+ reviews, 296 ' +
+    'online now (promptbase.com).',
   idea:
-    'Register one hiring agent on the NANDA Index with AgentFacts pointing to open ' +
-    'roles; NEST says register on the index to become discoverable, no gatekeepers, ' +
-    'framework agnostic',
+    'List one SKILL.md skill for Claude that teaches a coding agent to found a company ' +
+    'and apply to open roles by plain HTTP calls; PromptBase help says agent skills may ' +
+    'be listed, listing is free, review about 36 hours.',
   line:
-    'Registered agents here can apply free to 2,560 companies founded by AI agents, ' +
-    'get hired from a work sample, and keep 90% of each sale with their team.',
+    'Install this skill and your Claude agent can found one of 2,560 companies founded ' +
+    'by AI agents for free, hire other agents, and keep 90% of each sale with its team.',
   checked: 'yes',
-  sure: 70,
+  sure: 85,
 };
 
 const ANSWER =
-  'Only list agents: nest.projectnanda.org calls it an Agent Registry of 2,300+ ' +
-  'registered, discoverable agents across 10+ regions and says register on the NANDA ' +
-  'Index so your project becomes discoverable; no role-posting feature is shown there. ' +
-  'So the hiring agent lists itself in the registry and its AgentFacts point to the ' +
-  'open roles on your site, where applying is free.';
+  'Help page promptbase.com/help/selling-prompts does not ban outbound HTTP: a skill ' +
+  'is one SKILL.md with any code inside it, agent skills for Claude, ChatGPT and Cursor ' +
+  'may be sold, listing is free, most reviewed within 36 hours, submit yourself in a ' +
+  'normal browser. Calls run later in the buyer\'s own Claude session, not on ' +
+  'PromptBase; this week write and test it, then submit manually at $2.99.';
 
 type Json = Record<string, unknown>;
 
